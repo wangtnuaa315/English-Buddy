@@ -1,0 +1,45 @@
+# ======================
+# Backend (Python)
+# ======================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Environment Variables (Keep API keys secret!)
+backend/.env
+
+# Local Database & Caches
+*.sqlite3
+*.db
+backend/data/
+
+# ======================
+# Frontend (Node.js/React)
+# ======================
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Editor directories and files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
